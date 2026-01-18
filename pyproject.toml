@@ -1,0 +1,19 @@
+[project]
+name = "condos"
+version = "0.1.0"
+description = "Modelo de Dominio para una aplicación de Administración de Condominios y Propietarios"
+authors = [
+    {name = "Diego Bastardo"}
+]
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "sqlalchemy (>=2.0.45,<3.0.0)",
+    "psycopg2 (>=2.9.11,<3.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
